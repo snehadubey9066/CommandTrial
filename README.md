@@ -1,0 +1,2 @@
+# CommandTrial
+trying all commands
